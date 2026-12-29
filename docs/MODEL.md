@@ -1,0 +1,5 @@
+# Independent pairing model
+
+N is one of 4,8,12,16,20,24. There are N/4 sheets, zero-based i. Front [N−2i,1+2i], back [2+2i,N−1−2i]. For inverse page p, let low=min(p,N+1−p). Sheet = ceil(low/2); odd low means front, even low means back. If p is in the lower half, odd means right and even means left; if in upper half, invert position. Thus every page maps to exactly one slot and reconstructs every list of sides. Sequential numeric pairs [2i+1,2i+2] are illustrative, not actual facing-page conventions. Invalid nonintegral/out-of-range page returns null; invalid count normalizes to12.
+
+Examples: N12 sheet1 front12/1 back2/11, sheet3 front8/5 back6/7. Page12→sheet1/front/left. N4 only sheet front4/1 back2/3. Draft count has no effect until Apply. Viewing mode/side/pair are independent from count transaction history. No actual printer, calibration, export or physical duplex orientation guarantee.
