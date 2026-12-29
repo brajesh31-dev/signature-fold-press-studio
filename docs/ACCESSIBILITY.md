@@ -1,0 +1,3 @@
+# Native accessibility
+
+Each page has semantic landmarks, skip navigation, one h1 and descriptive image alternatives. The bench uses native labelled selects/buttons, visible focus indicators, a responsive semantic table and an announced status/locator. Page numbers and side identities are text, never color-only state. Sequential mode disables irrelevant side/Flip controls. Two discrete panels remain readable at narrow widths. Reduced motion disables smooth scrolling and visual transitions. No account or external font.
