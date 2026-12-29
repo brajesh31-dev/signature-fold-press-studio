@@ -1,0 +1,3 @@
+# Editorial visual system
+
+Warm paper, strong dark ink, deep red rules, serif headlines and numbered folio labels distinguish the five pages. Home uses an oversized edition cover; archive alternates graphic study positions; method/privacy use a quiet marginal essay structure; the instrument is a dark plate with two contrasted numbered leaves. Four abstract vector artworks and CSS motifs are independently authored. The official [Framer Tiramisu marketplace description](https://www.framer.com/marketplace/templates/tiramisu/) was consulted solely for the broad editorial publication/sequence hierarchy. No template source, asset, copy, layout or license transferred. All project names and editions are fictional.
