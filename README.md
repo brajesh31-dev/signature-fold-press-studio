@@ -1,0 +1,41 @@
+# Signature Fold Press Studio
+
+![Original folded booklet artwork](site/art/cover.svg)
+
+Five independent canonical pages form a fictional editorial print practice, with original abstract vector covers and an interactive page-order table. The illustrative booklet model computes actual imposed pairs and compares ordinary sequential numerical order. There is no professional printing or production workflow, actual printing control, commercial service or proprietary artwork.
+
+## Table of contents
+- [Home](site/index.html)
+- [Edition archive](site/work.html)
+- [Imposition bench](site/bench.html)
+- [Method](site/method.html)
+- [Privacy and limits](site/privacy.html)
+- [Model](docs/MODEL.md), [Design](docs/DESIGN.md), [Accessibility](docs/ACCESSIBILITY.md), [Testing](docs/TESTING.md)
+- [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+
+## Native bench
+
+| Setting | Actual state |
+| --- | --- |
+| Draft count | 4,8,12,16,20,24. Apply commits the count. |
+| Sheet | 1…N/4, clamps when count shrinks |
+| Side | Front or back; Flip changes side |
+| Sequential pair | 1…N/2; independent index |
+| Locate page | 1…N, exact sheet, side and left/right position |
+| History | Up to 32 applied count transitions; identical Apply is a no-op |
+
+For zero-based sheet i and N pages, front=[N−2i,1+2i], back=[2+2i,N−1−2i]. The left/right notation is a fixed display convention, not advice about physical duplex orientation. Reading-order mode shows [1,2],[3,4],…; this is a sequential comparison and not an actual facing-page convention. Sheet count is N/4. Every page occurs precisely once across all sheets and sides. The UI displays actual paired page numbers, separate original abstract CSS motifs, inverse location and full register. The archive’s four- and twenty-four-page links initialize corresponding examples; default12. Undo restores the last count, retaining or clamping independent viewing indexes. Reset restores the opening count and default viewing state.
+
+```text
+  native draft count → Apply → count history
+                           ↓
+          all imposed sheet pairs and inverse
+            ↓                   ↓
+ selected sheet + side    all-page register
+            ↓                   ↓
+  two real numbered panels  location receipt
+            ↑
+    alternative sequential comparison
+```
+
+Serve site through a static server with JS module MIME types. Run Node24 `npm test`. Prepared hosted fixtures use pinned Playwright and existing Chrome. No runtime packages or network services. Independent finite checks cover all 84 valid page placements over six counts,42 invalid locations,241 normalization inputs,36 pairwise count transitions and exact bounded history. Hosted execution and deployment pending at preparation. This source preview makes no separate distribution license, release, package, or print guarantee.
