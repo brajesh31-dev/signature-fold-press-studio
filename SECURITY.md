@@ -1,0 +1,3 @@
+# Security
+
+No runtime network requests, account system, analytics, persistence or external asset loads are used. Input only permits a bounded fixed page-count choices; all generated numbers and receipts use textContent, not HTML interpretation. There are no secrets or server-side commands. Privately report a reproducible issue through the repository security reporting feature when available. Include affected source revision and minimized input, never private credentials.
